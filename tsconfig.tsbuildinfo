@@ -1,0 +1,1 @@
+{"root":["./src/firebase.ts","./src/main.tsx","./src/vite-env.d.ts","./src/components/card.tsx","./src/components/layout.tsx","./src/routes/authaction.tsx","./src/routes/notfound.tsx","./src/routes/resetpassword.tsx","./src/routes/verifyemail.tsx"],"version":"5.9.3"}
